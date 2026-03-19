@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #1e1e1e;
+}
+
+.app {
+  width: 900px;
+  height: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 10px;
+  background: #fff;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.app.dark {
+  background: #2b2b2b;
+  color: #fff;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.top {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.top input {
+  width: 300px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #6c63ff;
+  outline: none;
+}
+
+.top select,
+.top button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #6c63ff;
+  color: #fff;
+  cursor: pointer;
+}
+
+.list {
+  width: 60%;
+  margin: auto;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #dcdcff;
+}
+
+.item input {
+  width: 18px;
+  height: 18px;
+  accent-color: #6c63ff;
+}
+
+.item span {
+  font-size: 15px;
+}
+
+.item span.done {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.add {
+  position: absolute;
+  bottom: 25px;
+  right: 25px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: none;
+  background: #6c63ff;
+  color: #fff;
+  font-size: 30px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(108, 99, 255, 0.5);
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.box {
+  width: 350px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  animation: scaleIn 0.3s ease;
+}
+
+.app.dark .box {
+  background: #3a3a3a;
+  color: #fff;
+}
+
+.box h3 {
+  margin-bottom: 15px;
+}
+
+.box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #6c63ff;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.actions button {
+  padding: 8px 20px;
+  border-radius: 6px;
+  border: 1px solid #6c63ff;
+  cursor: pointer;
+}
+
+.actions button:first-child {
+  background: transparent;
+  color: #6c63ff;
+}
+
+.actions button:last-child {
+  background: #6c63ff;
+  color: #fff;
+}
